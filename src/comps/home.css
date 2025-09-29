@@ -1,0 +1,15 @@
+.strip{
+    min-height: 350px;
+    background: gray;
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.strip h1{
+    color: white;
+    text-shadow: 1px 3px 0 #969696, 1px 13px 5px #aba8a8
+}
